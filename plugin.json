@@ -1,0 +1,16 @@
+{
+  "id": "droppedneedle-edition-merger",
+  "name": "Edition Auto-Merger",
+  "version": "1.0.0",
+  "author": "pranav-ramesh",
+  "description": "Automatically consolidates split edition downloads into the canonical album directory to prevent 409 conflicts.",
+  "entrypoint": "merger:EditionMergerPlugin",
+  "hooks": [
+    "on_download_completed",
+    "on_pre_scan_reconciliation"
+  ],
+  "settings": {
+    "auto_merge_release_groups": true,
+    "prefer_expanded_edition": true
+  }
+}
