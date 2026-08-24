@@ -19,3 +19,4 @@ droppedneedle-edition-merger/
 ├── merger.py            # Event hook implementations
 ├── requirements.txt     # Python dependencies
 └── README.md            # Documentation
+
